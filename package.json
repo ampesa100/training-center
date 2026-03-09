@@ -1,0 +1,13 @@
+{
+  "name": "training-center-management",
+  "version": "1.0.0",
+  "description": "نظام إدارة مركز التدريب",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "build": "cd backend && npm install --production"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
